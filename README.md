@@ -1,3 +1,5 @@
+<img src="logo.svg" width="72" alt="">
+
 # Kredi Defteri
 
 Kredinin gerçek maliyetini tek sayfada gösteren hesaplayıcı. Krediyi bir kez gir, bütün bölümler aynı krediden hesaplansın.
@@ -13,7 +15,7 @@ Kredinin gerçek maliyetini tek sayfada gösteren hesaplayıcı. Krediyi bir kez
 
 ## Kullanım
 
-`index.html` dosyasını aç. Kurulum ve internet gerekmez. Girilen sayılar yalnızca o cihazda saklanır.
+`index.html` dosyasını aç. Kurulum ve internet gerekmez. Telefon, tablet ve bilgisayara uyar; Safari'de Paylaş > Ana Ekrana Ekle ile kendi simgesiyle açılır. Girilen sayılar yalnızca o cihazda saklanır.
 
 ## Hesap yöntemi
 
